@@ -1,0 +1,33 @@
+{
+    "release":
+    {
+        "latest_version": "4.0.5.0",
+        "version_tag": "Release",
+        "release_date": "2025-11-29",
+
+        "release_notes_src": "https://cdn.jsdelivr.net/gh/N2N-GO/appinfo@main/n2ngo/release_notes/n2ngo_release-4.0.5.0.md",
+
+        "bin_srcs":
+        {
+            "win":
+            {
+                "x86_64": "https://cdn.jsdelivr.net/gh/N2N-GO/appinfo@main/n2ngo/storage/N2N GO-4.0.5.0_Release-x86_64-MinimalSetup.exe",
+                "arm64": "https://cdn.jsdelivr.net/gh/N2N-GO/appinfo@main/n2ngo/storage/N2N GO-4.0.5.0_Release-arm64-MinimalSetup.exe"
+            }
+        }
+    }
+    ,"_develop":
+    {
+        "latest_version": "4.0.5.0",
+        "version_tag": "Develop",
+
+        "bin_srcs":
+        {
+            "win":
+            {
+                "x86_64": "https://cdn.jsdelivr.net/gh/N2N-GO/appinfo@main/n2ngo/storage/N2N GO-4.0.5.0_Develop-x86_64-MinimalSetup.exe",
+                "arm64": "https://cdn.jsdelivr.net/gh/N2N-GO/appinfo@main/n2ngo/storage/N2N GO-4.0.5.0_Develop-arm64-MinimalSetup.exe"
+            }
+        }
+    }
+}
